@@ -1,4 +1,4 @@
-# Memory Match Game 🎮
+# Memory Match Game made with AI 🎮
 
 A beautiful, playful memory card matching game built with React and Tailwind CSS. Features smooth animations, local score tracking, and a distinctive retro-modern design.
 
